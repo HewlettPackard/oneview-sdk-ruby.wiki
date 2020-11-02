@@ -10,6 +10,7 @@ You can find the latest supported HPE OneView Ruby SDK [here](https://github.com
 Refer to 
 * Supported HPE OneView Ruby [APIs Implementation](https://github.com/HewlettPackard/oneview-sdk-ruby/blob/master/endpoints-support.md)
 
+***
 
 ## Installation
 You can either use a docker container which will have the oneview-sdk-ruby installed or perform local installation.
@@ -41,6 +42,7 @@ $ docker run -it hewlettpackardenterprise/hpe-oneview-sdk-for-ruby:v5.16.0-OV5.4
   $ gem install oneview-sdk
   ```
 
+***
 
 ## Configuration
 The OneView client has a few configuration options, which you can pass in during creation:
@@ -174,6 +176,7 @@ level=(Symbol, etc.) # The parameter here will be the log_level attribute
 
 :lock: Tip: When the log_level is set to debug, API request options will be logged (including auth tokens and passwords); be careful to protect secret information.
 
+***
 
 ## API Implementation
 
@@ -268,6 +271,8 @@ OneviewSDK::API2000::EthernetNetwork     # OneviewSDK::API2000::C7000::EthernetN
 ```
 
 We understand that this can be confusing, so to avoid any confusion or unexpected behavior, we recommend specifying the full namespace identifier in your code. At the very least, set defaults explicitly using `OneviewSDK.api_version = <ver>` and `OneviewSDK::API300.variant = <variant>`, as the defaults may change.
+
+***
 
 ## Resources
 Each OneView and Image Streamer resource is exposed via a Ruby class, enabling CRUD-like functionality (with some exceptions).
@@ -388,6 +393,7 @@ This example is about as basic as it gets, but you can make any type of OneView 
 If a resource does not do what you need, this will allow you to do it.
 Please refer to the documentation and [code](lib/oneview-sdk/rest.rb) for complete list of methods and information about how to use them.
 
+***
 
 ## CLI
 This gem also comes with a command-line interface to make interacting with OneView possible without the need to create a Ruby program or script.
@@ -487,6 +493,8 @@ $ oneview-sdk-ruby cert import https://oneview.example.com
 $ oneview-sdk-ruby scmb
 $ oneview-sdk-ruby scmb -r 'scmb.ethernet-networks.#'
 ```
+
+***
 
 # Getting Help - How can I get help & support
 
