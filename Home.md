@@ -1,6 +1,6 @@
 Welcome to the oneview-sdk-ruby wiki!
 
-## Introduction
+# Introduction
 HPE OneView makes it simple to deploy and manage today’s complex hybrid cloud infrastructure. HPE OneView can help you transform your data center to software-defined, and it supports HPE’s broad portfolio of servers, storage, and networking solutions, ensuring the simple and automated management of your hybrid infrastructure. Software-defined intelligence enables a template-driven approach for deploying, provisioning, updating, and integrating compute, storage, and networking infrastructure.
 
 The OneView SDK for Ruby provides a Ruby library to easily interact with HPE OneView and HPE Image Streamer APIs. The Ruby library enables developers to easily build integrations and scalable solutions with HPE OneView and Image Streamer.
@@ -12,7 +12,7 @@ Refer to
 
 ***
 
-## Installation
+# Installation
 You can either use a docker container which will have the oneview-sdk-ruby installed or perform local installation.
 ###  Docker Setup
 We also provide a lightweight and easy way to test and execute `oneview-sdk-ruby`. The `hpe-oneview-sdk-for-ruby:<tag>` docker image contains
@@ -44,7 +44,7 @@ $ docker run -it hewlettpackardenterprise/hpe-oneview-sdk-for-ruby:v5.16.0-OV5.4
 
 ***
 
-## Configuration
+# Configuration
 The OneView client has a few configuration options, which you can pass in during creation:
 
 ```ruby
@@ -274,7 +274,7 @@ We understand that this can be confusing, so to avoid any confusion or unexpecte
 
 ***
 
-## Resources
+# Resources
 Each OneView and Image Streamer resource is exposed via a Ruby class, enabling CRUD-like functionality (with some exceptions).
 
 Once you instantiate a resource object, you can call intuitive methods such as `resource.create`, `resource.update` and `resource.delete`. In addition, resources respond to helpful methods such as `.each`, `.eql?(other_resource)`, `.like(other_resource)`, `.retrieve!`, and many others.
@@ -547,10 +547,12 @@ When creating an issue, recommend providing the following and any additional inf
 Learn more about HPE OneView at [hpe.com/info/oneview](hpe.com/info/oneview)
 
 ***
-## License
+# License
 This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICENSE) for more info.
 
-## Contributing and feature requests
+***
+
+# Contributing and feature requests
 **Contributing:** You know the drill. Fork it, branch it, change it, commit it, and pull-request it.
 We are passionate about improving this project, and glad to accept help to make it better.
 
