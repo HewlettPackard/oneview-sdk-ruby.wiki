@@ -4,6 +4,8 @@
 * [Introduction](https://github.com/HewlettPackard/oneview-sdk-ruby/wiki#introduction)
 * [Installation](https://github.com/HewlettPackard/oneview-sdk-ruby/wiki#installation)
 * [Configuration](https://github.com/HewlettPackard/oneview-sdk-ruby/wiki#configuration)
+* [API Implementation](https://github.com/HewlettPackard/oneview-sdk-ruby/wiki#api-implementation)
+* [Resources](https://github.com/HewlettPackard/oneview-sdk-ruby/wiki#resources)
 * [Getting Help & Support](https://github.com/HewlettPackard/oneview-sdk-ruby/wiki#getting-help---how-can-i-get-help--support)
 * [Additional Resources](https://github.com/HewlettPackard/oneview-sdk-ruby/wiki#additional-resources)
 * [License](https://github.com/HewlettPackard/oneview-sdk-ruby/wiki#license)
