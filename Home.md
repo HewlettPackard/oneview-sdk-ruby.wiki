@@ -490,17 +490,16 @@ $ oneview-sdk-ruby scmb -r 'scmb.ethernet-networks.#'
 
 # Getting Help - How can I get help & support
 
-Are you running into a road block? Have an issue with unexpected behavior? Feel free to open a new issue on the [issue tracker](https://github.com/HewlettPackard/oneview-python/issues)
+Are you running into a road block? Have an issue with unexpected behavior? Feel free to open a new issue on the [issue tracker](https://github.com/HewlettPackard/oneview-sdk-ruby/issues)
 
 When creating an issue, recommend providing the following and any additional information which would help address quicker.
 
 > ### Scenario/Intent
 > [What you are trying to achieve but can't?]
 > ### Environment Details
-> - **OneView SDK Version:** [Version of this SDK for which you are encountering the issue]
+> - **OneView Ruby SDK Version:** [Version of this SDK for which you are encountering the issue]
 > - **OneView Appliance Version:** [Version of the OneView appliance you're interacting with]
 > - **OneView Client API Version:** [API version of your client object]
-> - **Python Version:** [Version of Python in your environment]
 > - **Platform:** [OS distribution and release version]
 > ### Steps to Reproduce
 > [What are the complete steps needed to do in order to reproduce your problem?]
@@ -518,7 +517,7 @@ When creating an issue, recommend providing the following and any additional inf
 * [HPE OneView PowerShell Library](https://github.com/HewlettPackard/POSH-HPEOneView)
 * [HPE OneView Chef Library](https://github.com/HewlettPackard/oneview-chef)
 * [HPE OneView Ansible Library](https://github.com/HewlettPackard/oneview-ansible)
-* [HPE OneView Ruby Library](https://github.com/HewlettPackard/oneview-sdk-ruby)
+* [HPE OneView Python Library](https://github.com/HewlettPackard/oneview-python)
 * [HPE OneView Go Language Library](https://github.com/HewlettPackard/oneview-golang)
 * [HPE OneView Terraform Library](https://github.com/HewlettPackard/terraform-provider-oneview)
 
