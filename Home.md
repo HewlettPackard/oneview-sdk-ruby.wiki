@@ -8,8 +8,8 @@ The OneView SDK for Ruby provides a Ruby library to easily interact with HPE One
 You can find the latest supported HPE OneView Ruby SDK [here](https://github.com/HewlettPackard/oneview-sdk-ruby/releases/latest)
 
 Refer to 
-* Supported HPE OneView Ruby [APIs Implementation](https://github.com/HewlettPackard/oneview-sdk-ruby/blob/master/endpoints-support.md) and 
-* OneView Ruby SDK Reference documentation [SDK documentation](https://hewlettpackard.github.io/oneview-sdk-ruby/index.html).
+* Supported HPE OneView Ruby [APIs Implementation](https://github.com/HewlettPackard/oneview-sdk-ruby/blob/master/endpoints-support.md)
+
 
 ## Installation
 You can either use a docker container which will have the oneview-sdk-ruby installed or perform local installation.
