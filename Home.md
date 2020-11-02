@@ -5,7 +5,7 @@ HPE OneView makes it simple to deploy and manage today’s complex hybrid cloud 
 
 The OneView SDK for Ruby provides a Ruby library to easily interact with HPE OneView and HPE Image Streamer APIs. The Ruby library enables developers to easily build integrations and scalable solutions with HPE OneView and Image Streamer.
 
-You can find the latest supported HPE OneView Ruby SDK [here] (https://github.com/HewlettPackard/oneview-sdk-ruby/releases/latest)
+You can find the latest supported HPE OneView Ruby SDK [here](https://github.com/HewlettPackard/oneview-sdk-ruby/releases/latest)
 
 ## Installation
 You can either use a docker container which will have the oneview-sdk-ruby installed or perform local installation.
